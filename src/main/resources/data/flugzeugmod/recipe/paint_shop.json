@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "RYB",
+    "IHI",
+    "III"
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "Y": "minecraft:yellow_dye",
+    "B": "minecraft:blue_dye",
+    "I": "minecraft:iron_ingot",
+    "H": "minecraft:hopper"
+  },
+  "result": {
+    "id": "flugzeugmod:paint_shop",
+    "count": 1
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "engine_propeller": {
+    "subtitle": "subtitles.flugzeugmod.engine_propeller",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_propeller"
+      }
+    ]
+  },
+  "engine_jet": {
+    "subtitle": "subtitles.flugzeugmod.engine_jet",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_jet"
+      }
+    ]
+  },
+  "crash": {
+    "subtitle": "subtitles.flugzeugmod.crash",
+    "sounds": [
+      {
+        "name": "flugzeugmod:crash"
+      }
+    ]
+  },
+  "stall_warning": {
+    "subtitle": "subtitles.flugzeugmod.stall_warning",
+    "sounds": [
+      {
+        "name": "flugzeugmod:stall_warning"
+      }
+    ]
+  },
+  "refuel": {
+    "subtitle": "subtitles.flugzeugmod.refuel",
+    "sounds": [
+      {
+        "name": "flugzeugmod:refuel"
+      }
+    ]
+  },
+  "engine_car": {
+    "subtitle": "subtitles.flugzeugmod.engine_car",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_car"
+      }
+    ]
+  },
+  "horn": {
+    "subtitle": "subtitles.flugzeugmod.horn",
+    "sounds": [
+      {
+        "name": "flugzeugmod:horn"
+      }
+    ]
+  },
+  "engine_bike": {
+    "subtitle": "subtitles.flugzeugmod.engine_bike",
+    "sounds": [
+      {
+        "name": "flugzeugmod:engine_bike"
+      }
+    ]
+  },
+  "gun_pistol": {
+    "subtitle": "subtitles.flugzeugmod.gun_pistol",
+    "sounds": [
+      {
+        "name": "flugzeugmod:gun_pistol"
+      }
+    ]
+  },
+  "gun_shotgun": {
+    "subtitle": "subtitles.flugzeugmod.gun_shotgun",
+    "sounds": [
+      {
+        "name": "flugzeugmod:gun_shotgun"
+      }
+    ]
+  },
+  "gun_rifle": {
+    "subtitle": "subtitles.flugzeugmod.gun_rifle",
+    "sounds": [
+      {
+        "name": "flugzeugmod:gun_rifle"
+      }
+    ]
+  },
+  "gun_sniper": {
+    "subtitle": "subtitles.flugzeugmod.gun_sniper",
+    "sounds": [
+      {
+        "name": "flugzeugmod:gun_sniper"
+      }
+    ]
+  },
+  "taser": {
+    "subtitle": "subtitles.flugzeugmod.taser",
+    "sounds": [
+      {
+        "name": "flugzeugmod:taser"
+      }
+    ]
+  },
+  "grenade_launch": {
+    "subtitle": "subtitles.flugzeugmod.grenade_launch",
+    "sounds": [
+      {
+        "name": "flugzeugmod:grenade_launch"
+      }
+    ]
+  },
+  "cannon": {
+    "subtitle": "subtitles.flugzeugmod.cannon",
+    "sounds": [
+      {
+        "name": "flugzeugmod:cannon",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "siren": {
+    "subtitle": "subtitles.flugzeugmod.siren",
+    "sounds": [
+      {
+        "name": "flugzeugmod:siren",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "rotor": {
+    "subtitle": "subtitles.flugzeugmod.rotor",
+    "sounds": [
+      {
+        "name": "flugzeugmod:rotor",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "jet_flyby": {
+    "subtitle": "subtitles.flugzeugmod.jet_flyby",
+    "sounds": [
+      {
+        "name": "flugzeugmod:jet_flyby",
+        "attenuation_distance": 160
+      }
+    ]
+  },
+  "drone_buzz": {
+    "subtitle": "subtitles.flugzeugmod.drone_buzz",
+    "sounds": [
+      {
+        "name": "flugzeugmod:drone_buzz",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "wanted_up": {
+    "subtitle": "subtitles.flugzeugmod.wanted_up",
+    "sounds": [
+      {
+        "name": "flugzeugmod:wanted_up"
+      }
+    ]
+  }
+}

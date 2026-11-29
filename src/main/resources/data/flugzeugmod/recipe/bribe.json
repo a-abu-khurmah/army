@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EEE",
+    "EPE",
+    "EEE"
+  ],
+  "key": {
+    "E": "minecraft:emerald",
+    "P": "minecraft:paper"
+  },
+  "result": {
+    "id": "flugzeugmod:bribe",
+    "count": 1
+  }
+}
