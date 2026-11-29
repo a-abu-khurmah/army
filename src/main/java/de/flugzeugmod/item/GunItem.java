@@ -2,7 +2,7 @@ package de.flugzeugmod.item;
 
 import de.flugzeugmod.weapon.Ballistics;
 import de.flugzeugmod.weapon.GunType;
-import net.minecraft.entity.LivingEntity;
+import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.player.PlayerInventory;
 import net.minecraft.item.Item;
@@ -41,7 +41,7 @@ public class GunItem extends Item {
         if (world instanceof ServerWorld sw) {
             if (!free) takeAmmo(user.getInventory(), 1);
             Ballistics.fire(sw, user, user.getEyePos(), user.getRotationVec(1f), gun, user.isSneaking() ? 0f : 0.01f);
-            if (stack.isDamageable()) stack.damage(1, user, LivingEntity.getSlotForHand(hand));
+            if (stack.isDamageable()) stack.damage(1, user, hand == Hand.MAIN_HAND ? EquipmentSlot.MAINHAND : EquipmentSlot.OFFHAND);
         } else {
             // Rückstoß: Blick springt etwas nach oben
             user.setPitch(user.getPitch() - gun.recoil * (user.isSneaking() ? 0.5f : 1f));
